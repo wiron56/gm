@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Great Motor Enterprise | Dent Repair and Car Painting, Mentiri</title>
+<meta name="description" content="Auto body shop in Mentiri, Brunei. Dent repair and car painting by an experienced team. Call or WhatsApp for a quote.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Narrow:wght@600;700&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#f5f4ef; --ink:#14212b; --steel:#cdd2d4; --primer:#8a949a;
+    --clear:#12324a; --tape:#f0c419; --line:#d9dcdb;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--paper);color:var(--ink);font:400 1.0625rem/1.6 "IBM Plex Sans",system-ui,sans-serif}
+  h1,h2,h3{font-family:"Archivo Narrow","Arial Narrow",sans-serif;font-weight:700;line-height:1.05;margin:0}
+  a{color:inherit}
+  :focus-visible{outline:3px solid var(--clear);outline-offset:3px}
+  .wrap{max-width:60rem;margin:0 auto;padding:0 1.25rem}
+
+  /* Hero */
+  .hero{background:var(--ink);color:var(--paper);padding:2.5rem 0 0}
+  .logo{display:block;width:min(100%,24rem);height:auto;background:#fff;margin:0 0 3rem}
+  .hero h1{font-size:clamp(2.8rem,10vw,5.6rem);max-width:12ch}
+  .hero p.lead{max-width:34rem;margin:1.25rem 0 2rem;color:#d7dbdd;font-size:1.15rem}
+  .btns{display:flex;flex-wrap:wrap;gap:.75rem;padding-bottom:3rem}
+  .btn{display:inline-block;padding:.9rem 1.4rem;font:700 1.1rem/1 "Archivo Narrow",sans-serif;text-decoration:none;border:2px solid var(--tape)}
+  .btn.main{background:var(--tape);color:var(--ink)}
+  .btn.alt{color:var(--tape)}
+  .btn:hover{background:var(--paper);border-color:var(--paper);color:var(--ink)}
+  /* Masking-tape edge */
+  .tape{height:14px;background:repeating-linear-gradient(135deg,var(--tape) 0 14px,#d9ad0c 14px 28px)}
+
+  section{padding:3.5rem 0;border-bottom:1px solid var(--line)}
+  h2{font-size:clamp(2rem,6vw,3rem);margin-bottom:1.5rem}
+
+  /* Services */
+  .services{display:grid;gap:2rem}
+  @media(min-width:44rem){.services{grid-template-columns:1fr 1fr}}
+  .services h3{font-size:1.9rem;margin-bottom:.5rem;border-left:8px solid var(--tape);padding-left:.75rem}
+  .services p{margin:0;max-width:30rem}
+  .more{margin-top:2rem;color:#46535c}
+
+  /* Process: a real sequence, shown as the surface changing */
+  .stages{list-style:none;margin:0;padding:0;display:grid;gap:0;border:1px solid var(--ink)}
+  .stages li{display:grid;grid-template-columns:3.2rem 1fr;align-items:center;gap:1rem;padding:1rem;border-bottom:1px solid var(--ink)}
+  .stages li:last-child{border-bottom:0}
+  .stages b{font:700 1.3rem/1 "Archivo Narrow",sans-serif}
+  .stages span{display:block;color:#33404a;font-size:.98rem}
+  .stages li:nth-child(1){background:var(--steel)}
+  .stages li:nth-child(2){background:#bcc2c4}
+  .stages li:nth-child(3){background:var(--primer);color:#fff}
+  .stages li:nth-child(3) span{color:#eef1f2}
+  .stages li:nth-child(4){background:var(--clear);color:#fff}
+  .stages li:nth-child(4) span{color:#dbe6ee}
+  .stages li:nth-child(5){background:#0b2234;color:#fff}
+  .stages li:nth-child(5) span{color:#dbe6ee}
+
+  /* Photos */
+  .photos{display:grid;gap:1rem}
+  @media(min-width:44rem){.photos{grid-template-columns:1fr 1fr 1fr}}
+  .photo{aspect-ratio:4/3;background:var(--steel);display:grid;place-items:center;text-align:center;padding:1rem;color:#46535c;border:1px dashed var(--primer)}
+  .photo img{width:100%;height:100%;object-fit:cover;display:block}
+
+  /* Find us */
+  dl{margin:0;display:grid;gap:1.25rem}
+  dt{font-weight:500;color:#46535c;font-size:.95rem}
+  dd{margin:0;font-size:1.2rem}
+  .map{display:inline-block;margin-top:1.5rem}
+
+
+  /* Prices */
+  .prices{list-style:none;margin:0;padding:0;border-top:2px solid var(--ink)}
+  .prices li{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;padding:1rem 0;border-bottom:1px solid var(--line)}
+  .prices b{font:700 1.7rem/1 "Archivo Narrow",sans-serif;white-space:nowrap}
+
+  footer{padding:2rem 0;font-size:.95rem;color:#46535c}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <img class="logo" src="logo.webp" width="800" height="299" alt="Perusahaan Great Motor, Great Motor Enterprise">
+    <h1>Dents out. Paint matched.</h1>
+    <p class="lead">Auto body repair in Mentiri. We fix dents and respray panels so your car looks the way it did before the accident.</p>
+    <div class="btns">
+      <a class="btn main" href="tel:+6738827274">Call +673 882 7274</a>
+      <a class="btn alt" href="https://wa.me/6738827274">WhatsApp us</a>
+    </div>
+  </div>
+  <div class="tape" aria-hidden="true"></div>
+</header>
+
+<main>
+  <section id="services">
+    <div class="wrap">
+      <h2>What we do</h2>
+      <div class="services">
+        <div>
+          <h3>Dent repair</h3>
+          <p>Door dings, crushed panels, and everything in between. We pull and shape the metal back to its original line.</p>
+        </div>
+        <div>
+          <h3>Car painting</h3>
+          <p>Full respray or single panels, colour matched to your car so the repair doesn’t show.</p>
+        </div>
+      </div>
+      <p class="more">Not sure if we can fix it? Send a photo on WhatsApp and we’ll tell you.</p>
+    </div>
+  </section>
+
+  <section id="prices">
+    <div class="wrap">
+      <h2>Prices</h2>
+      <ul class="prices">
+        <li><span>Repaint door, simple job</span><b>B$120</b></li>
+      </ul>
+      <p class="more">The final price depends on the car and the damage. Send a photo on WhatsApp for an exact quote.</p>
+    </div>
+  </section>
+
+  <section id="process">
+    <div class="wrap">
+      <h2>How a repair goes</h2>
+      <ol class="stages">
+        <li><b>1</b><div>Assess<span>We look at the damage and give you a quote.</span></div></li>
+        <li><b>2</b><div>Repair<span>The dent is worked out and the panel smoothed.</span></div></li>
+        <li><b>3</b><div>Prime<span>The panel is sanded and primed for paint.</span></div></li>
+        <li><b>4</b><div>Colour<span>Matched paint goes on in even coats.</span></div></li>
+        <li><b>5</b><div>Finish<span>Clear coat and polish. You pick up your car.</span></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="work">
+    <div class="wrap">
+      <h2>Our work</h2>
+      <div class="photos">
+        <!-- Replace each .photo div with: <div class="photo"><img src="before-after-1.jpg" alt="Door dent before and after repair"></div> -->
+        <div class="photo">Photo of finished work</div>
+        <div class="photo">Photo of finished work</div>
+        <div class="photo">Photo of finished work</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="find-us">
+    <div class="wrap">
+      <h2>Find the shop</h2>
+      <dl>
+        <div><dt>Address</dt><dd>Jalan Kota Batu, Mentiri, Brunei</dd></div>
+        <div><dt>Opening hours</dt><dd>Monday to Saturday, 8am to 5pm<br>Short break from 12pm to 1pm</dd></div>
+        <div><dt>Phone and WhatsApp</dt><dd><a href="tel:+6738827274">+673 882 7274</a></dd></div>
+      </dl>
+      <a class="btn main map" href="https://maps.app.goo.gl/pj1fuEwvw7opJRpQ6">Open in Google Maps</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">© <span id="y">2026</span> Great Motor Enterprise</div>
+</footer>
+<script>document.getElementById("y").textContent=new Date().getFullYear();</script>
+</body>
+</html>

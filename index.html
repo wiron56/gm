@@ -23,7 +23,7 @@
 
   /* Hero */
   .hero{background:var(--ink);color:var(--paper);padding:2.5rem 0 0}
-  .logo{display:block;height:4.25rem;width:auto;max-width:100%;background:#fff;margin:0 0 3rem}
+  .logo{display:block;width:min(100%,24rem);height:auto;background:#fff;margin:0 0 3rem}
   .hero h1{font-size:clamp(2.8rem,10vw,5.6rem);max-width:12ch}
   .hero p.lead{max-width:34rem;margin:1.25rem 0 2rem;color:#d7dbdd;font-size:1.15rem}
   .btns{display:flex;flex-wrap:wrap;gap:.75rem;padding-bottom:3rem}
@@ -76,13 +76,6 @@
   .prices{list-style:none;margin:0;padding:0;border-top:2px solid var(--ink)}
   .prices li{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;padding:1rem 0;border-bottom:1px solid var(--line)}
   .prices b{font:700 1.7rem/1 "Archivo Narrow",sans-serif;white-space:nowrap}
-
-  /* Find us photos */
-  .where{display:grid;gap:1.5rem;margin:2.5rem 0 0;padding:0}
-  @media(min-width:44rem){.where{grid-template-columns:1fr 1fr}}
-  .where figure{margin:0}
-  .where img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block;background:var(--steel)}
-  .where figcaption{margin-top:.5rem;font-size:.95rem;color:#46535c}
 
   footer{padding:2rem 0;font-size:.95rem;color:#46535c}
 </style>
@@ -164,10 +157,6 @@
         <div><dt>Phone and WhatsApp</dt><dd><a href="tel:+6738827274">+673 882 7274</a></dd></div>
       </dl>
       <a class="btn main map" href="https://maps.app.goo.gl/pj1fuEwvw7opJRpQ6">Open in Google Maps</a>
-      <div class="where">
-        <figure><img src="workshop-yard.jpg" width="1200" height="900" loading="lazy" alt="Great Motor workshop building and yard with cars parked outside"><figcaption>The workshop and yard</figcaption></figure>
-        <figure><img src="workshop-sign.jpg" width="1200" height="900" loading="lazy" alt="White Workshop sign reading Great Motor on the fence at Jalan Kota Batu"><figcaption>Look for this sign on the fence</figcaption></figure>
-      </div>
     </div>
   </section>
 </main>

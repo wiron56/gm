@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Great Motor Enterprise | Dent Repair and Car Painting, Mentiri</title>
+<meta name="description" content="Auto body shop in Mentiri, Brunei. Dent repair and car painting by an experienced team. Call or WhatsApp for a quote.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Narrow:wght@600;700&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
+<script>try{var t=localStorage.getItem("gm-theme");if(t==="dark"||t==="light")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+<style>
+  :root{
+    --bg:#f5f4ef; --fg:#14212b; --muted:#46535c; --line:#d9dcdb;
+    --hero-bg:#14212b; --hero-fg:#f5f4ef; --hero-muted:#d7dbdd;
+    --steel:#cdd2d4; --primer:#8a949a; --clear:#12324a; --tape:#f0c419; --focus:#12324a;
+    color-scheme:light;
+  }
+  @media(prefers-color-scheme:dark){
+    :root:not([data-theme="light"]){--bg:#0e161c;--fg:#ecefef;--muted:#a8b3ba;--line:#2a3842;--hero-bg:#070c10;--focus:#f0c419;color-scheme:dark}
+  }
+  :root[data-theme="dark"]{--bg:#0e161c;--fg:#ecefef;--muted:#a8b3ba;--line:#2a3842;--hero-bg:#070c10;--focus:#f0c419;color-scheme:dark}
+
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--fg);font:400 1.0625rem/1.6 "IBM Plex Sans",system-ui,sans-serif}
+  h1,h2,h3{font-family:"Archivo Narrow","Arial Narrow",sans-serif;font-weight:700;line-height:1.05;margin:0}
+  a{color:inherit}
+  :focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+  .hero :focus-visible{outline-color:var(--tape)}
+  .wrap{max-width:60rem;margin:0 auto;padding:0 1.25rem}
+
+  /* Hero */
+  .hero{background:var(--hero-bg);color:var(--hero-fg);padding:2.5rem 0 0}
+  .top{display:flex;flex-wrap:wrap;align-items:flex-start;gap:1rem;margin:0 0 3rem}
+  .logo{display:block;width:min(100%,24rem);height:auto;background:#fff}
+  .tools{display:flex;gap:.5rem;margin-left:auto}
+  .tool{font:600 .95rem/1 "Archivo Narrow",sans-serif;background:transparent;color:var(--hero-fg);border:2px solid var(--hero-fg);padding:.65rem .9rem;cursor:pointer}
+  .tool:hover{background:var(--hero-fg);color:#14212b}
+  .hero h1{font-size:clamp(2.8rem,10vw,5.6rem);max-width:12ch}
+  .hero p.lead{max-width:34rem;margin:1.25rem 0 2rem;color:var(--hero-muted);font-size:1.15rem}
+  .btns{display:flex;flex-wrap:wrap;gap:.75rem;padding-bottom:3rem}
+  .btn{display:inline-block;padding:.9rem 1.4rem;font:700 1.1rem/1 "Archivo Narrow",sans-serif;text-decoration:none;border:2px solid var(--tape)}
+  .btn.main{background:var(--tape);color:#14212b}
+  .btn.alt{color:var(--tape)}
+  .btn:hover{background:#f5f4ef;border-color:#f5f4ef;color:#14212b}
+  /* Masking-tape edge */
+  .tape{height:14px;background:repeating-linear-gradient(135deg,var(--tape) 0 14px,#d9ad0c 14px 28px)}
+
+  section{padding:3.5rem 0;border-bottom:1px solid var(--line)}
+  h2{font-size:clamp(2rem,6vw,3rem);margin-bottom:1.5rem}
+
+  /* Services */
+  .services{display:grid;gap:2rem}
+  @media(min-width:44rem){.services{grid-template-columns:1fr 1fr}}
+  .services h3{font-size:1.9rem;margin-bottom:.5rem;border-left:8px solid var(--tape);padding-left:.75rem}
+  .services p{margin:0;max-width:30rem}
+  .more{margin-top:2rem;color:var(--muted)}
+
+  /* Prices */
+  .prices{list-style:none;margin:0;padding:0;border-top:2px solid var(--fg)}
+  .prices li{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;padding:1rem 0;border-bottom:1px solid var(--line)}
+  .prices b{font:700 1.7rem/1 "Archivo Narrow",sans-serif;white-space:nowrap}
+
+  .disclaimer{margin:0 0 2.5rem;padding:.9rem 1rem;border-left:8px solid var(--tape);background:rgba(127,127,127,.14);max-width:40rem}
+  .disclaimer.end{margin:2.5rem 0 0}
+  .sub{font-size:1.9rem;margin:0 0 .75rem}
+  .sub.later{margin-top:3rem}
+  .note{margin:0 0 1.75rem;color:var(--muted);max-width:34rem}
+  .note.after{margin:1.75rem 0 0}
+  .pkgs{display:grid;gap:2rem}
+  @media(min-width:44rem){.pkgs{grid-template-columns:1fr 1fr}}
+  .pkg h4{font:700 1.3rem/1.15 "Archivo Narrow",sans-serif;margin:0 0 .5rem}
+
+  /* Process: a real sequence, shown as the surface changing */
+  .stages{list-style:none;margin:0;padding:0;display:grid;gap:0;border:1px solid var(--fg)}
+  .stages li{display:grid;grid-template-columns:3.2rem 1fr;align-items:center;gap:1rem;padding:1rem;border-bottom:1px solid var(--fg);color:#14212b}
+  .stages li:last-child{border-bottom:0}
+  .stages b{font:700 1.3rem/1 "Archivo Narrow",sans-serif}
+  .stages strong{font-weight:500}
+  .stages span{display:block;color:#33404a;font-size:.98rem}
+  .stages li:nth-child(1){background:var(--steel)}
+  .stages li:nth-child(2){background:#bcc2c4}
+  .stages li:nth-child(3){background:var(--primer);color:#fff}
+  .stages li:nth-child(3) span{color:#eef1f2}
+  .stages li:nth-child(4){background:var(--clear);color:#fff}
+  .stages li:nth-child(4) span{color:#dbe6ee}
+  .stages li:nth-child(5){background:#0b2234;color:#fff}
+  .stages li:nth-child(5) span{color:#dbe6ee}
+
+
+  /* Find us */
+  dl{margin:0;display:grid;gap:1.25rem}
+  dt{font-weight:500;color:var(--muted);font-size:.95rem}
+  dd{margin:0;font-size:1.2rem}
+  .map{display:inline-block;margin-top:1.5rem}
+
+  footer{padding:2rem 0;font-size:.95rem;color:var(--muted)}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="top">
+      <img class="logo" src="logo.webp" width="800" height="299" alt="Perusahaan Great Motor, Great Motor Enterprise">
+      <div class="tools">
+        <button class="tool" id="lang-btn" type="button">BM</button>
+        <button class="tool" id="theme-btn" type="button">Dark mode</button>
+      </div>
+    </div>
+    <h1 data-i18n="h1">Dents out. Paint matched.</h1>
+    <p class="lead" data-i18n="lead">Auto body repair in Mentiri. We fix dents and respray panels so your car looks the way it did before the accident.</p>
+    <div class="btns">
+      <a class="btn main" href="tel:+6738827274" data-i18n="call">Call +673 882 7274</a>
+      <a class="btn alt" href="https://wa.me/6738827274" data-i18n="wa">WhatsApp us</a>
+    </div>
+  </div>
+  <div class="tape" aria-hidden="true"></div>
+</header>
+
+<main>
+  <section id="services">
+    <div class="wrap">
+      <h2 data-i18n="h_services">What we do</h2>
+      <div class="services">
+        <div>
+          <h3 data-i18n="s1t">Dent repair</h3>
+          <p data-i18n="s1">Door dings, crushed panels, and everything in between. We pull and shape the metal back to its original line.</p>
+        </div>
+        <div>
+          <h3 data-i18n="s2t">Car painting</h3>
+          <p data-i18n="s2">Full respray or single panels, colour matched to your car so the repair doesn’t show.</p>
+        </div>
+      </div>
+      <p class="more" data-i18n="more1">Not sure if we can fix it? Send a photo on WhatsApp and we’ll tell you.</p>
+    </div>
+  </section>
+
+  <section id="prices">
+    <div class="wrap">
+      <h2 data-i18n="h_prices">Prices</h2>
+      <p class="disclaimer" data-i18n="more2">These prices are a guide for standard paint. Different paints and finishes, such as metallic, pearl, or matte, can cost more, so the final price depends on the car, the damage, and the paint you choose. Send a photo on WhatsApp for an exact quote.</p>
+      <h3 class="sub" data-i18n="h_full">Full car repaint</h3>
+      <p class="note" data-i18n="n_inside">Inside means up to the door frames and door corners, not the seats.</p>
+      <div class="pkgs">
+        <div class="pkg">
+          <h4 data-i18n="k1">Outside only, paint in good condition</h4>
+          <ul class="prices">
+          <li><span data-i18n="v_small">Small car</span><b>B$1000</b></li>
+          <li><span data-i18n="v_big">Big car</span><b>B$1200</b></li>
+          <li><span data-i18n="v_van">Van</span><b>B$1300–1500</b></li>
+          </ul>
+        </div>
+        <div class="pkg">
+          <h4 data-i18n="k2">Outside only, dead or peeling paint</h4>
+          <ul class="prices">
+          <li><span data-i18n="v_small">Small car</span><b>B$1300</b></li>
+          <li><span data-i18n="v_big">Big car</span><b>B$1400</b></li>
+          <li><span data-i18n="v_van">Van</span><b>B$1600</b></li>
+          </ul>
+        </div>
+        <div class="pkg">
+          <h4 data-i18n="k3">Inside and outside, paint in good condition</h4>
+          <ul class="prices">
+          <li><span data-i18n="v_small">Small car</span><b>B$1300</b></li>
+          <li><span data-i18n="v_big">Big car</span><b>B$1400–1500</b></li>
+          <li><span data-i18n="v_van">Van</span><b>B$1600–1800</b></li>
+          </ul>
+        </div>
+        <div class="pkg">
+          <h4 data-i18n="k4">Inside and outside, dead or peeling paint</h4>
+          <ul class="prices">
+          <li><span data-i18n="v_small">Small car</span><b>B$1500</b></li>
+          <li><span data-i18n="v_big">Big car</span><b>B$2000–2500</b></li>
+          <li><span data-i18n="v_van">Van</span><b>B$2000–2500</b></li>
+          </ul>
+        </div>
+      </div>
+      <h3 class="sub later" data-i18n="h_parts">Single parts</h3>
+      <div class="pkgs">
+        <div class="pkg">
+          <h4 data-i18n="c1">Bumper, front or back</h4>
+          <ul class="prices">
+          <li><span data-i18n="r_each">Each</span><b>B$150</b></li>
+          </ul>
+        </div>
+        <div class="pkg">
+          <h4 data-i18n="c2">Fender, front or back</h4>
+          <ul class="prices">
+          <li><span data-i18n="r_f1">One fender</span><b>B$100–120</b></li>
+          <li><span data-i18n="r_f2">Two fenders</span><b>B$200–240</b></li>
+          </ul>
+        </div>
+        <div class="pkg">
+          <h4 data-i18n="c4">Door, front or back</h4>
+          <ul class="prices">
+          <li><span data-i18n="r_d1">One door</span><b>B$120</b></li>
+          <li><span data-i18n="r_d2">Two doors</span><b>B$240</b></li>
+          </ul>
+        </div>
+        <div class="pkg">
+          <h4 data-i18n="c9">Bonnet, front or back</h4>
+          <ul class="prices">
+          <li><span data-i18n="r_good">Paint in good condition</span><b>B$150</b></li>
+          <li><span data-i18n="r_dead">Dead or peeling paint</span><b>B$180</b></li>
+          </ul>
+        </div>
+        <div class="pkg">
+          <h4 data-i18n="c6">Roof</h4>
+          <ul class="prices">
+          <li><span data-i18n="r_good">Paint in good condition</span><b>B$180</b></li>
+          <li><span data-i18n="r_dead">Dead or peeling paint</span><b>B$250</b></li>
+          </ul>
+        </div>
+        <div class="pkg">
+          <h4 data-i18n="c7">Rims</h4>
+          <ul class="prices">
+          <li><span data-i18n="r_rim1">One rim</span><b>B$50</b></li>
+          <li><span data-i18n="r_rim4">Set of four</span><b>B$200</b></li>
+          </ul>
+        </div>
+        <div class="pkg">
+          <h4 data-i18n="c8">Headlight lacquer</h4>
+          <ul class="prices">
+          <li><span data-i18n="r_h1">One headlight</span><b>B$25</b></li>
+          <li><span data-i18n="r_h2">Both headlights</span><b>B$50</b></li>
+          </ul>
+        </div>
+      </div>
+      <p class="note after" data-i18n="n_install">Want something installed, or painted as well? The price depends on the job, so ask us for a quote.</p>
+    </div>
+  </section>
+
+  <section id="process">
+    <div class="wrap">
+      <h2 data-i18n="h_process">How a repair goes</h2>
+      <ol class="stages">
+        <li><b>1</b><div><strong data-i18n="st1">Assess</strong><span data-i18n="sd1">We look at the damage and give you a quote.</span></div></li>
+        <li><b>2</b><div><strong data-i18n="st2">Repair</strong><span data-i18n="sd2">The dent is worked out and the panel smoothed.</span></div></li>
+        <li><b>3</b><div><strong data-i18n="st3">Prime</strong><span data-i18n="sd3">The panel is sanded and primed for paint.</span></div></li>
+        <li><b>4</b><div><strong data-i18n="st4">Colour</strong><span data-i18n="sd4">Matched paint goes on in even coats.</span></div></li>
+        <li><b>5</b><div><strong data-i18n="st5">Finish</strong><span data-i18n="sd5">Clear coat and polish. You pick up your car.</span></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="find-us">
+    <div class="wrap">
+      <h2 data-i18n="h_find">Find the shop</h2>
+      <dl>
+        <div><dt data-i18n="addr">Address</dt><dd>Jalan Kota Batu, Mentiri, Brunei</dd></div>
+        <div><dt data-i18n="hrs">Opening hours</dt><dd data-i18n="hrs_v">Monday to Saturday, 8am to 5pm<br>Short break from 12pm to 1pm</dd></div>
+        <div><dt data-i18n="ph">Phone and WhatsApp</dt><dd><a href="tel:+6738827274">+673 882 7274</a></dd></div>
+      </dl>
+      <a class="btn main map" href="https://maps.app.goo.gl/pj1fuEwvw7opJRpQ6" data-i18n="maps">Open in Google Maps</a>
+      <p class="disclaimer end" data-i18n="n_complaint">If you have a complaint about your car or the work, please bring it to the owner only, and not to the workers, so it can be dealt with properly.</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">© <span id="y">2026</span> Great Motor Enterprise</div>
+</footer>
+<script>
+(function(){
+  var y=document.getElementById("y"); if(y) y.textContent=new Date().getFullYear();
+  var root=document.documentElement;
+  var MS={
+    h1:"Penyok dibaiki. Cat sepadan.",
+    lead:"Bengkel baiki badan kereta di Mentiri. Kami membaiki penyok dan mengecat semula panel supaya kereta anda kelihatan seperti sebelum kemalangan.",
+    call:"Hubungi +673 882 7274",
+    wa:"WhatsApp kami",
+    h_services:"Perkhidmatan kami",
+    s1t:"Baiki penyok",
+    s1:"Penyok kecil di pintu, panel remuk, dan semua di antaranya. Kami tarik dan bentuk semula logam ke bentuk asalnya.",
+    s2t:"Mengecat kereta",
+    s2:"Cat semula penuh atau panel tertentu sahaja, dengan warna yang sepadan supaya kesan pembaikan tidak kelihatan.",
+    more1:"Tidak pasti kami boleh baiki? Hantar gambar melalui WhatsApp dan kami akan beritahu anda.",
+    h_prices:"Harga",
+    p1:"Cat semula pintu, kerja mudah",
+    more2:"Harga ini sebagai panduan untuk cat biasa. Cat dan kemasan yang berbeza, seperti metalik, mutiara, atau matte, boleh lebih mahal, jadi harga akhir bergantung pada kereta, kerosakan, dan cat yang anda pilih. Hantar gambar melalui WhatsApp untuk sebut harga yang tepat.",
+    h_process:"Cara pembaikan dijalankan",
+    st1:"Penilaian", sd1:"Kami periksa kerosakan dan beri anda sebut harga.",
+    st2:"Pembaikan", sd2:"Penyok dibaiki dan panel dilicinkan.",
+    st3:"Primer", sd3:"Panel digosok dan disapu primer sebelum dicat.",
+    st4:"Warna", sd4:"Cat yang sepadan disapu secara sekata.",
+    st5:"Kemasan", sd5:"Salutan jernih dan digilap. Kereta anda sedia diambil.",
+    h_find:"Cari bengkel kami",
+    addr:"Alamat",
+    hrs:"Waktu operasi",
+    hrs_v:"Isnin hingga Sabtu, 8 pagi hingga 5 petang<br>Waktu rehat singkat dari 12 tengah hari hingga 1 petang",
+    ph:"Telefon dan WhatsApp",
+    maps:"Buka di Google Maps",
+    h_full:"Cat semula seluruh kereta",
+    n_inside:"Bahagian dalam bermaksud sehingga bingkai pintu dan sudut pintu, bukan kerusi.",
+    k1:"Bahagian luar sahaja, cat masih baik",
+    k2:"Bahagian luar sahaja, cat mati atau mengelupas",
+    k3:"Dalam dan luar, cat masih baik",
+    k4:"Dalam dan luar, cat mati atau mengelupas",
+    v_small:"Kereta kecil",
+    v_big:"Kereta besar",
+    v_van:"Van",
+    h_parts:"Bahagian tertentu",
+    c1:"Bumper, depan atau belakang",
+    c2:"Fender, depan atau belakang",
+    c4:"Pintu, depan atau belakang",
+    r_each:"Setiap satu",
+    r_f1:"Satu fender",
+    r_f2:"Dua fender",
+    r_d1:"Satu pintu",
+    r_d2:"Dua pintu",
+    c9:"Bonet, depan atau belakang",
+    c6:"Bumbung",
+    c7:"Rim",
+    c8:"Lakuer lampu depan",
+    r_good:"Cat masih baik",
+    r_dead:"Cat mati atau mengelupas",
+    r_rim1:"Satu rim",
+    r_rim4:"Set empat",
+    r_h1:"Satu lampu depan",
+    r_h2:"Kedua-dua lampu depan",
+    n_install:"Mahu sesuatu dipasang, atau dicat sekali? Harganya bergantung pada kerja tersebut, sila tanya kami untuk sebut harga.",
+    n_complaint:"Jika anda ada sebarang aduan tentang kereta atau kerja yang dibuat, sila berbincang dengan pemilik sahaja, dan bukan dengan pekerja, supaya ia dapat diselesaikan dengan sewajarnya."
+  };
+  var TITLE_MS="Great Motor Enterprise | Baiki Penyok dan Cat Kereta, Mentiri";
+  var DESC_MS="Bengkel badan kereta di Mentiri, Brunei. Baiki penyok dan cat kereta oleh pasukan berpengalaman. Hubungi atau WhatsApp untuk sebut harga.";
+  var UI={
+    en:{dark:"Dark mode",light:"Light mode",sw:"BM",aria:"Tukar ke Bahasa Melayu"},
+    ms:{dark:"Mod gelap",light:"Mod cerah",sw:"EN",aria:"Switch to English"}
+  };
+  var metaDesc=document.querySelector('meta[name="description"]');
+  var TITLE_EN=document.title, DESC_EN=metaDesc?metaDesc.getAttribute("content"):"";
+  var tb=document.getElementById("theme-btn"), lb=document.getElementById("lang-btn");
+  var lang="en";
+
+  function get(k){try{return localStorage.getItem(k)}catch(e){return null}}
+  function put(k,v){try{localStorage.setItem(k,v)}catch(e){}}
+  function theme(){
+    return root.getAttribute("data-theme")||(window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light");
+  }
+  function buttons(){
+    var u=UI[lang];
+    tb.textContent=theme()==="dark"?u.light:u.dark;
+    lb.textContent=u.sw;
+    lb.setAttribute("aria-label",u.aria);
+  }
+  function render(){
+    var els=document.querySelectorAll("[data-i18n]");
+    for(var i=0;i<els.length;i++){
+      var el=els[i], k=el.getAttribute("data-i18n");
+      if(el.getAttribute("data-en")===null) el.setAttribute("data-en",el.innerHTML);
+      el.innerHTML=(lang==="ms"&&MS[k])?MS[k]:el.getAttribute("data-en");
+    }
+    root.lang=lang;
+    document.title=lang==="ms"?TITLE_MS:TITLE_EN;
+    if(metaDesc) metaDesc.setAttribute("content",lang==="ms"?DESC_MS:DESC_EN);
+    buttons();
+  }
+
+  tb.addEventListener("click",function(){
+    var n=theme()==="dark"?"light":"dark";
+    root.setAttribute("data-theme",n); put("gm-theme",n); buttons();
+  });
+  lb.addEventListener("click",function(){
+    lang=lang==="ms"?"en":"ms"; put("gm-lang",lang); render();
+  });
+
+  var saved=get("gm-lang");
+  lang=(saved==="ms"||saved==="en")?saved:(((navigator.language||"").toLowerCase().indexOf("ms")===0)?"ms":"en");
+  render();
+})();
+</script>
+</body>
+</html>
